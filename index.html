@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heritage House Museum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Heritage House Museum</h1>
+    <p id="status" class="status" role="status">Checking opening hours...</p>
+    <nav>
+      <a href="#highlights">Highlights</a>
+      <a href="#exhibits">Exhibits</a>
+      <a href="#hours">Hours</a>
+      <a href="#book">Book a visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="highlights">
+      <h2>Highlights</h2>
+      <div class="slider" aria-roledescription="carousel" aria-label="Exhibit highlights">
+        <figure class="slide active">
+          <img src="pottery.svg" alt="Illustration of a patterned clay pot">
+          <figcaption>Clay Pottery</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="beadwork.svg" alt="Illustration of a colourful bead collar">
+          <figcaption>Beadwork</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="drum.svg" alt="Illustration of a wooden drum">
+          <figcaption>Drums and Music</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="tools.svg" alt="Illustration of early stone tools">
+          <figcaption>Stone Tools</figcaption>
+        </figure>
+        <button type="button" class="arrow prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="arrow next" aria-label="Next slide">&#10095;</button>
+      </div>
+      <div class="dots"></div>
+    </section>
+
+    <section id="exhibits">
+      <h2>Exhibits</h2>
+      <div class="gallery">
+        <article class="card">
+          <img src="pottery.svg" alt="">
+          <h3>Clay Pottery</h3>
+          <p>Vessels used for cooking, storage and ceremonies.</p>
+        </article>
+        <article class="card">
+          <img src="beadwork.svg" alt="">
+          <h3>Beadwork</h3>
+          <p>Jewellery whose colours and patterns carry meaning.</p>
+        </article>
+        <article class="card">
+          <img src="drum.svg" alt="">
+          <h3>Drums and Music</h3>
+          <p>Instruments that accompanied dance and storytelling.</p>
+        </article>
+        <article class="card">
+          <img src="tools.svg" alt="">
+          <h3>Stone Tools</h3>
+          <p>How early people cut, scraped and hunted.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="hours">
+      <h2>Opening Hours</h2>
+      <!-- JavaScript reads the hours from data-open and data-close (0 = Sunday) -->
+      <table>
+        <thead>
+          <tr><th>Day</th><th>Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr data-day="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-day="2" data-open="09:00" data-close="17:00"><td>Tuesday</td><td>9:00 AM - 5:00 PM</td></tr>
+          <tr data-day="3" data-open="09:00" data-close="17:00"><td>Wednesday</td><td>9:00 AM - 5:00 PM</td></tr>
+          <tr data-day="4" data-open="09:00" data-close="17:00"><td>Thursday</td><td>9:00 AM - 5:00 PM</td></tr>
+          <tr data-day="5" data-open="09:00" data-close="17:00"><td>Friday</td><td>9:00 AM - 5:00 PM</td></tr>
+          <tr data-day="6" data-open="10:00" data-close="16:00"><td>Saturday</td><td>10:00 AM - 4:00 PM</td></tr>
+          <tr data-day="0" data-open="11:00" data-close="16:00"><td>Sunday</td><td>11:00 AM - 4:00 PM</td></tr>
+        </tbody>
+      </table>
+      <p>All times are East Africa Time.</p>
+    </section>
+
+    <section id="book">
+      <h2>Book a Visit</h2>
+      <form id="booking" novalidate>
+        <label for="name">Full name</label>
+        <input id="name" type="text" autocomplete="name">
+        <small id="name-error"></small>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email">
+        <small id="email-error"></small>
+
+        <label for="phone">Phone (e.g. 0712345678)</label>
+        <input id="phone" type="tel" autocomplete="tel">
+        <small id="phone-error"></small>
+
+        <label for="date">Visit date</label>
+        <input id="date" type="date">
+        <small id="date-error"></small>
+
+        <label for="time">Arrival time</label>
+        <input id="time" type="time">
+        <small id="time-error"></small>
+
+        <label for="visitors">Number of visitors (1-20)</label>
+        <input id="visitors" type="number" min="1" max="20" value="1">
+        <small id="visitors-error"></small>
+
+        <button type="submit">Book visit</button>
+        <p id="success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Student project. Heritage House Museum is fictional.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

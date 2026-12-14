@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Georgia, serif; line-height: 1.6; background: #faf6ef; color: #2b2118; }
+header { background: #3e2a1c; color: #fff; text-align: center; padding: 1.5rem 1rem; }
+header h1 { margin: 0 0 .5rem; }
+nav a { color: #f3d9a4; margin: 0 .6rem; display: inline-block; }
+.status { display: inline-block; margin: 0 0 .75rem; padding: .25rem 1rem; border-radius: 999px; background: #666; font-weight: bold; }
+.status.open { background: #1f7a3a; }
+.status.closed { background: #a32d22; }
+main { max-width: 960px; margin: auto; padding: 0 1rem; }
+section { padding: 2rem 0; }
+img { width: 100%; display: block; }
+
+.slider { position: relative; max-width: 640px; margin: auto; }
+.slide { display: none; margin: 0; text-align: center; }
+.slide.active { display: block; }
+.slide img { border-radius: 8px; }
+.arrow { position: absolute; top: 40%; border: 0; background: rgba(0,0,0,.6); color: #fff; padding: .6rem .9rem; cursor: pointer; }
+.prev { left: .5rem; }
+.next { right: .5rem; }
+.dots { text-align: center; }
+.dots button { width: 14px; height: 14px; margin: 0 4px; padding: 0; border: 0; border-radius: 50%; background: #c9b8a0; cursor: pointer; }
+.dots button.active { background: #3e2a1c; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+.card h3, .card p { margin: .5rem 1rem; }
+
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { border: 1px solid #d8cbb5; padding: .5rem 1rem; text-align: left; }
+th { background: #3e2a1c; color: #fff; }
+tr.today { background: #f3d9a4; font-weight: bold; }
+
+form { display: flex; flex-direction: column; max-width: 420px; }
+label { margin-top: .5rem; font-weight: bold; }
+input { padding: .5rem; font: inherit; border: 1px solid #a8977d; border-radius: 4px; }
+input.invalid { border-color: #a32d22; }
+small { color: #a32d22; min-height: 1.2em; }
+button[type="submit"] { padding: .7rem; font: inherit; background: #3e2a1c; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+#success { color: #1f7a3a; font-weight: bold; }
+footer { text-align: center; padding: 1rem; background: #3e2a1c; color: #fff; }
