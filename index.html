@@ -77,7 +77,7 @@
         <thead>
           <tr><th>Day</th><th>Hours</th></tr>
         </thead>
-        <tbody>
+        <tbody id="hours-body">
           <tr data-day="1"><td>Monday</td><td>Closed</td></tr>
           <tr data-day="2" data-open="09:00" data-close="17:00"><td>Tuesday</td><td>9:00 AM - 5:00 PM</td></tr>
           <tr data-day="3" data-open="09:00" data-close="17:00"><td>Wednesday</td><td>9:00 AM - 5:00 PM</td></tr>
@@ -117,14 +117,15 @@
         <input id="visitors" type="number" min="1" max="20" value="1">
         <small id="visitors-error"></small>
 
-        <button type="submit">Book visit</button>
+        <button type="submit" id="book-btn">Book visit</button>
         <p id="success" role="status"></p>
+        <p id="form-error" class="form-error" role="alert"></p>
       </form>
     </section>
   </main>
 
   <footer>
-    <p>Student project. Heritage House Museum is fictional.</p>
+    <p>Student project. Heritage House Museum is fictional. <a href="admin.html">Staff login</a></p>
   </footer>
 
   <script src="script.js"></script>

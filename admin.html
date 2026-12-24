@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Staff area - Heritage House Museum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Staff area</h1>
+    <nav><a href="index.html">Back to the website</a></nav>
+  </header>
+
+  <main class="admin">
+    <!-- Login -->
+    <section id="login-view">
+      <h2>Staff login</h2>
+      <form id="login-form">
+        <label for="password">Admin password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <p id="login-error" class="form-error" role="alert"></p>
+        <button type="submit">Log in</button>
+      </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="hidden">
+      <div class="toolbar">
+        <button type="button" id="logout" class="btn light">Log out</button>
+      </div>
+      <p id="storage-warning" class="banner hidden">
+        Bookings are only being kept in temporary memory and will be lost when the server restarts.
+        Connect a database (see README) to save them permanently.
+      </p>
+
+      <h2>Bookings (<span id="count">0</span>)</h2>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Search name, email, phone or reference" aria-label="Search bookings">
+        <button type="button" id="export" class="btn light">Download CSV</button>
+        <button type="button" id="refresh" class="btn light">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Ref</th><th>Name</th><th>Email</th><th>Phone</th><th>Date</th><th>Time</th><th>Visitors</th><th></th></tr>
+          </thead>
+          <tbody id="bookings-body"></tbody>
+        </table>
+      </div>
+      <p id="no-bookings" class="hidden">No bookings yet.</p>
+
+      <h2>Opening status and hours</h2>
+      <form id="settings-form">
+        <label for="mode">Status shown on the website</label>
+        <select id="mode">
+          <option value="auto">Automatic (follow the opening hours)</option>
+          <option value="open">Always show "Open now"</option>
+          <option value="closed">Always show "Closed"</option>
+        </select>
+        <div id="settings-grid" class="settings-grid"></div>
+        <button type="submit" class="btn">Save settings</button>
+        <p id="settings-msg" class="msg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
